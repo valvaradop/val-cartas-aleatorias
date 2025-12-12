@@ -1,0 +1,33 @@
+@import "bootstrap/dist/css/bootstrap.min.css";
+
+body{
+    background: green;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container {
+    display:flex;
+    height: 400px;
+    width: 300px;
+    background: white;
+    justify-content: space-between
+}
+
+#numero {
+    font-size: 80px;
+    
+}
+
+#simbolo1, #simbolo2 {
+    font-size: 40px;
+}
+
+.black {
+    color: black;
+}
+
+.red {
+    color:red;
+}
